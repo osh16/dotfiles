@@ -30,6 +30,7 @@ return {
 				},
 				capabilities = require("cmp_nvim_lsp").default_capabilities(),
 			})
+			vim.lsp.enable("powershell_es")
 			vim.keymap.set("n", "<leader>dl", vim.diagnostic.open_float, { desc = "diagnostic line" })
 			vim.keymap.set("n", "<leader>dc", function()
 				local msg = ""
