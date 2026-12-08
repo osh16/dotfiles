@@ -23,7 +23,14 @@ return {
 			enabled = true,
 			timeout = 3000,
 		},
-		picker = { enabled = true },
+		picker = {
+			enabled = true,
+			sources = {
+				-- Include dotfiles/hidden dirs (e.g. .config/nvim) but never .git
+				files = { hidden = true, exclude = { ".git" } },
+				smart = { hidden = true, exclude = { ".git" } },
+			},
+		},
 		quickfile = { enabled = true },
 		scope = { enabled = true },
 		statuscolumn = { enabled = true },
