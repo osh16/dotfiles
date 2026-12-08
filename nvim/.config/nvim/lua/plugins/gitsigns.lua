@@ -2,8 +2,8 @@ return {
   "lewis6991/gitsigns.nvim",
   event = { "BufReadPre", "BufNewFile" },
   opts = {
-    -- Show blame at end of the cursor line, as virtual text
-    current_line_blame = true,
+    -- Off by default; toggle with <leader>ht. Shows blame at end of line
+    current_line_blame = false,
     current_line_blame_opts = {
       virt_text_pos = "eol",
       delay = 300,
