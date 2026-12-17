@@ -2,15 +2,8 @@ return {
   "jpalardy/vim-slime",
   config = function()
     vim.g.slime_target = "tmux"
-
-    -- TODO: fá þetta til að virka
-    local function ensure_right_pane()
-      local tmux_pane = vim.fn.system("tmux display-message -p '#{pane_at_right}'"):gsub("\n", "")
-
-      if tmux_pane == "0" then
-				vim.fn.system("tmux select-pane -R")
-      end
-    end
+    -- Use default config without prompting for socket/pane each time
+    vim.g.slime_dont_ask_default = 1
     vim.g.slime_default_config = {
       socket_name = "default",
       target_pane = "{right-of}", -- Send to right pane

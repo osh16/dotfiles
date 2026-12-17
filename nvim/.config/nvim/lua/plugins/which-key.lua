@@ -5,6 +5,10 @@ return {
     -- your configuration comes here
     -- or leave it empty to use the default settings
     -- refer to the configuration section below
+    -- No auto trigger in visual mode: it swallows vim-slime's <C-c><C-c>
+    triggers = {
+      { "<auto>", mode = "nso" },
+    },
   },
   keys = {
     {
